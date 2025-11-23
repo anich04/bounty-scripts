@@ -1,0 +1,7 @@
+.DS_Store
+*.log
+/opt/
+/root/recon-output/
+/nuclei-templates/
+/SecLists/
+.env
